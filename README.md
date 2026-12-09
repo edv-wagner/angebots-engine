@@ -5,7 +5,7 @@
 **Konfigurierbare Angebots- und Kalkulationsengine** — define fields, formulas, rules, and
 priced components once per domain; a visual rules engine and a headless REST API do the rest.
 
-[![CI](https://github.com/blackburn2601/angebots-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/blackburn2601/angebots-engine/actions/workflows/ci.yml)
+[![CI](https://github.com/edv-wagner/angebots-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/edv-wagner/angebots-engine/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000)
 ![Prisma](https://img.shields.io/badge/Prisma-6-2d3748)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791)
@@ -94,7 +94,7 @@ external systems get a REST endpoint that runs the exact same engine.
 ### 1. Clone the repository
 
 ```bash
-git clone git@github.com:blackburn2601/angebots-engine.git
+git clone git@github.com:edv-wagner/angebots-engine.git
 cd angebots-engine
 ```
 
